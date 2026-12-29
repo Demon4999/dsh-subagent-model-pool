@@ -1,9 +1,14 @@
 {
   "name": "dsh-subagent-model-pool",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "角色化子代理模型候选池：按顺序尝试候选模型，失败或超时自动切换，并附带实际模型与回退记录。",
+  "keywords": ["dsh", "deepseek", "subagent", "model-routing", "plugin"],
+  "repository": { "type": "git", "url": "git+https://github.com/Demon4999/dsh-subagent-model-pool.git" },
+  "homepage": "https://github.com/Demon4999/dsh-subagent-model-pool#readme",
+  "bugs": { "url": "https://github.com/Demon4999/dsh-subagent-model-pool/issues" },
+  "publishConfig": { "access": "public" },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
