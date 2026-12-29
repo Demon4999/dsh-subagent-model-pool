@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent Model Pool",
+    "description": "Role-based candidate models for subagents. Tries candidates in order and automatically falls through on failure or timeout.",
+    "detail": "docs/DETAIL.md"
+  }
+}

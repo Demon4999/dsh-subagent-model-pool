@@ -1,0 +1,34 @@
+{
+  "name": "dsh-subagent-model-pool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "角色化子代理模型候选池：按顺序尝试候选模型，失败或超时自动切换，并附带实际模型与回退记录。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
